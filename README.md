@@ -1,2 +1,2 @@
 # ActionFi
-test
+testnet
